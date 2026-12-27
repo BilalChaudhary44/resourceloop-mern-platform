@@ -4,6 +4,20 @@ University resource-sharing platform for students to list, borrow, lend and revi
 
 Stack: React 19 + Vite 7 (`client/`) and Node.js + Express 5 + MongoDB Atlas / Mongoose 9 (`server/`).
 
+## Screenshots
+
+### Student Portal
+![Login](docs/screenshots/login.jpg)
+![Student dashboard](docs/screenshots/student-dashboard.jpg)
+![Explore items](docs/screenshots/explore-items.jpg)
+![My listings](docs/screenshots/my-listings.jpg)
+![My borrowings](docs/screenshots/my-borrowings.jpg)
+![Reviews](docs/screenshots/reviews.jpg)
+
+### Admin Panel
+![Admin dashboard](docs/screenshots/admin-dashboard.jpg)
+![Admin resources](docs/screenshots/admin-resources.jpg)
+
 ## Setup
 
 1. Install dependencies in both folders:
